@@ -17,9 +17,8 @@ except ImportError:
 # ==============================================================================
 # CONFIGURATION
 # ==============================================================================
-BASE_DIR = Path(
-    r"C:\Users\offic\Downloads\6b08317344cf1_ellipsis_case_comp\Blacklitt Case Comp"
-)
+BASE_DIR = Path(os.getenv("SHERLOCK_DATA_DIR", "."))
+
 TEAM_ID = "1234567899aryansingh"
 OUTPUT_CALIBRATION_CSV = BASE_DIR / "automated_pipeline_log.csv"
 OUTPUT_ENRICHED_CSV = BASE_DIR / f"Accounting_Sherlock_Enriched_{TEAM_ID}.csv"
